@@ -1,0 +1,18 @@
+insightflow-pro-demo
+│── app
+│   ├── __init__.py
+│   ├── main.py
+│   ├── model.py
+│   ├── static/
+│   │    └── style.css
+│   └── templates
+│        └── index.html
+│
+│── model
+│   └── trained_model.pkl
+│
+│── train_model.py
+│── requirements.txt
+│── .env
+│── setup.ps1   (for Windows PowerShell)
+│── setup.sh    (for Linux/Mac)
